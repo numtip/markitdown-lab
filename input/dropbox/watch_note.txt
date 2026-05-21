@@ -1,0 +1,2 @@
+Watch mode test
+This file should be ingested automatically.

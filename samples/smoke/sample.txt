@@ -1,0 +1,2 @@
+Hello MarkItDown
+This is a local text smoke test.
